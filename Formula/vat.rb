@@ -10,23 +10,23 @@ class Vat < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/takealook97/vat/releases/download/v0.8.2/vat_darwin_arm64.tar.gz"
-      sha256 "0c6e2154423c10c2fe36f1ebf540ca4422020c8492634ae07ac2c512892c5fdd"
+      url "https://github.com/takealook97/vat/releases/download/v0.9.0/vat_darwin_arm64.tar.gz"
+      sha256 "89770e092da9bd50fc7444e9ebce3e4653af94ca11f994adad27d9c2f8f276b2"
     end
     on_intel do
-      url "https://github.com/takealook97/vat/releases/download/v0.8.2/vat_darwin_amd64.tar.gz"
-      sha256 "fcc470c689d70db47afb7371f0807e74195babac019d55e37765495727a69191"
+      url "https://github.com/takealook97/vat/releases/download/v0.9.0/vat_darwin_amd64.tar.gz"
+      sha256 "6a8dfa294ca069e289049328aed29e0f96ba8296449cfee5188aa2a04a8ca944"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/takealook97/vat/releases/download/v0.8.2/vat_linux_arm64.tar.gz"
-      sha256 "060a0579a333fe62ec8f9b4f41dcb484ef5988b39dfe0d4d21f5f514d32011e7"
+      url "https://github.com/takealook97/vat/releases/download/v0.9.0/vat_linux_arm64.tar.gz"
+      sha256 "a8bfd90300461ba82a744ef2e7d86809c2b854f23af52618a5cd70fdfb08ed54"
     end
     on_intel do
-      url "https://github.com/takealook97/vat/releases/download/v0.8.2/vat_linux_amd64.tar.gz"
-      sha256 "c1cb80501ab42fa99176408cf31119ef0673c023d0d290ca326b088a9cfc1aab"
+      url "https://github.com/takealook97/vat/releases/download/v0.9.0/vat_linux_amd64.tar.gz"
+      sha256 "10bf0ae399d0c815ade7fa83e96f3cf65122f8b7aba82cfa7422b416c9ac87a4"
     end
   end
 
